@@ -318,6 +318,12 @@
       "description": "You can convert a string to uppercase using `toLocaleUpperCase` or `toUpperCase`.",
       "example": "const toUpper = (str) => str.toLocaleUpperCase();"
     },
+    "snippet::trim-repeated": {
+      "id": "snippet::trim-repeated",
+      "type": "simple",
+      "description": "You can trim repeated characters from a string using a regular expression.",
+      "example": "const trimRepeated = (str) => str.replace(new RegExp(`(?:${RegExp.escape(target)}){2,}`, 'g'), target);"
+    },
     "snippet::typeof": {
       "id": "snippet::typeof",
       "type": "simple",
@@ -672,6 +678,11 @@
       "type": "module",
       "moduleName": "toarray",
       "replacements": ["snippet::array-coerce"]
+    },
+    "trim-repeated": {
+      "type": "module",
+      "moduleName": "trim-repeated",
+      "replacements": ["snippet::trim-repeated"]
     },
     "uniq": {
       "type": "module",
